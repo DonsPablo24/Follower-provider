@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Follower provider - Premium Follower Growth Service</title>
+    <meta name="description" content="Boost your social media presence with high-quality followers from Follower provider. Fast, safe, and guaranteed service.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #05071E; /* Dark blue background */
+            color: #E0E0E0;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient-text {
+            background: linear-gradient(90deg, #4F46E5, #A855F7, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cta-button {
+            background: linear-gradient(90deg, #4F46E5, #A855F7);
+            transition: all 0.3s ease;
+            background-size: 200% auto;
+        }
+        .cta-button:hover {
+            background-position: right center;
+            transform: scale(1.05);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #A855F7;
+        }
+        .service-card {
+             border-color: transparent;
+             border-width: 2px;
+        }
+        .service-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(168, 85, 247, 0.2);
+            border-image: linear-gradient(to right, #4F46E5, #A855F7) 1;
+        }
+        .faq-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .faq-item[open] summary svg:last-child {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header id="header" class="glass-effect fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold hero-gradient-text">Follower provider</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#services" class="hover:text-purple-400 transition-colors">Services</a>
+                <a href="#features" class="hover:text-purple-400 transition-colors">Features</a>
+                <a href="#how-to-order" class="hover:text-purple-400 transition-colors">How to Order</a>
+                <a href="#faq" class="hover:text-purple-400 transition-colors">FAQ</a>
+            </nav>
+            <a href="https://t.me/nhtsnhts" target="_blank" class="hidden md:block cta-button text-white font-semibold py-2 px-6 rounded-lg shadow-lg">
+                Order Now
+            </a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-feather="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#services" class="block py-2 hover:text-purple-400">Services</a>
+            <a href="#features" class="block py-2 hover:text-purple-400">Features</a>
+            <a href="#how-to-order" class="block py-2 hover:text-purple-400">How to Order</a>
+            <a href="#faq" class="block py-2 hover:text-purple-400">FAQ</a>
+            <a href="https://t.me/nhtsnhts" target="_blank" class="mt-4 block text-center cta-button text-white font-semibold py-2 px-6 rounded-lg shadow-lg">
+                Order Now
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="pt-32 pb-20 relative overflow-hidden">
+            <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+            <div class="absolute top-0 left-0 w-96 h-96 bg-purple-600/20 rounded-full filter blur-3xl opacity-50 animate-blob"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-indigo-600/20 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-4000"></div>
+            
+            <div class="container mx-auto px-6 text-center relative z-10">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                    Elevate Your Presence on <br class="hidden md:block"> <span class="hero-gradient-text">Social Media</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-8">
+                    Get high-quality followers, likes, and views instantly. Follower provider is your trusted solution to grow your account quickly and safely.
+                </p>
+                <a href="#services" class="cta-button text-white font-bold py-4 px-10 rounded-full shadow-xl text-lg">
+                    View Packages
+                </a>
+            </div>
+        </section>
+
+        <!-- Services / Pricing Section -->
+        <section id="services" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Choose The Perfect Plan For You</h2>
+                    <p class="text-gray-400 mt-2">We offer a variety of packages to fit your growth needs.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- 100 Followers -->
+                    <div class="glass-effect rounded-xl p-8 text-center transition-all duration-300 service-card">
+                        <h3 class="text-2xl font-bold mb-2">100 Followers</h3>
+                        <p class="text-gray-400 mb-4">Perfect for a quick start.</p>
+                        <p class="text-4xl font-bold mb-6 hero-gradient-text">$1</p>
+                        <a href="https://t.me/nhtsnhts" target="_blank" class="block w-full cta-button text-white font-semibold py-3 rounded-lg">Order Now</a>
+                    </div>
+                    <!-- 500 Followers -->
+                    <div class="glass-effect rounded-xl p-8 text-center transition-all duration-300 service-card">
+                        <h3 class="text-2xl font-bold mb-2">500 Followers</h3>
+                        <p class="text-gray-400 mb-4">Great for steady growth.</p>
+                        <p class="text-4xl font-bold mb-6 hero-gradient-text">$3</p>
+                        <a href="https://t.me/nhtsnhts" target="_blank" class="block w-full cta-button text-white font-semibold py-3 rounded-lg">Order Now</a>
+                    </div>
+                    <!-- 1000 Followers -->
+                    <div class="glass-effect rounded-xl p-8 text-center transition-all duration-300 service-card">
+                        <h3 class="text-2xl font-bold mb-2">1,000 Followers</h3>
+                        <p class="text-gray-400 mb-4">Our most popular choice.</p>
+                        <p class="text-4xl font-bold mb-6 hero-gradient-text">$5</p>
+                        <a href="https://t.me/nhtsnhts" target="_blank" class="block w-full cta-button text-white font-semibold py-3 rounded-lg">Order Now</a>
+                    </div>
+                     <!-- 10,000 Followers -->
+                    <div class="glass-effect rounded-xl p-8 text-center transition-all duration-300 service-card">
+                        <h3 class="text-2xl font-bold mb-2">10,000 Followers</h3>
+                        <p class="text-gray-400 mb-4">Best value for massive reach.</p>
+                        <p class="text-4xl font-bold mb-6 hero-gradient-text">$25</p>
+                        <a href="https://t.me/nhtsnhts" target="_blank" class="block w-full cta-button text-white font-semibold py-3 rounded-lg">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-black bg-opacity-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Why Choose Follower provider?</h2>
+                    <p class="text-gray-400 mt-2">We provide the best service for your satisfaction.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="glass-effect p-6 rounded-lg text-center transition-all duration-300 feature-card border-2 border-transparent">
+                        <div class="inline-block p-4 bg-purple-500/20 rounded-full mb-4">
+                            <i data-feather="zap" class="w-8 h-8 text-purple-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Fast Process</h3>
+                        <p class="text-gray-400">Your order will be processed automatically by our system after payment.</p>
+                    </div>
+                    <div class="glass-effect p-6 rounded-lg text-center transition-all duration-300 feature-card border-2 border-transparent">
+                        <div class="inline-block p-4 bg-indigo-500/20 rounded-full mb-4">
+                            <i data-feather="shield" class="w-8 h-8 text-indigo-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Safe & Secure</h3>
+                        <p class="text-gray-400">We don't need your password. Just your username, and your account is safe.</p>
+                    </div>
+                    <div class="glass-effect p-6 rounded-lg text-center transition-all duration-300 feature-card border-2 border-transparent">
+                        <div class="inline-block p-4 bg-pink-500/20 rounded-full mb-4">
+                            <i data-feather="dollar-sign" class="w-8 h-8 text-pink-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Best Prices</h3>
+                        <p class="text-gray-400">Get quality services at the most competitive prices on the market.</p>
+                    </div>
+                    <div class="glass-effect p-6 rounded-lg text-center transition-all duration-300 feature-card border-2 border-transparent">
+                        <div class="inline-block p-4 bg-green-500/20 rounded-full mb-4">
+                            <i data-feather="award" class="w-8 h-8 text-green-400"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Guaranteed</h3>
+                        <p class="text-gray-400">We provide a refill guarantee if the number of followers decreases.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Order Section -->
+        <section id="how-to-order" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Ordering Is Super Easy</h2>
+                    <p class="text-gray-400 mt-2">In just 4 simple steps, your order will be processed.</p>
+                </div>
+                <div class="relative">
+                    <!-- Connector line -->
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-white/20 -translate-y-1/2"></div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                        <div class="text-center">
+                            <div class="relative inline-block">
+                                <div class="w-20 h-20 flex items-center justify-center rounded-full glass-effect border-2 border-purple-500 text-purple-400 text-3xl font-bold mx-auto">1</div>
+                            </div>
+                            <h3 class="mt-4 text-xl font-semibold">Choose Package</h3>
+                            <p class="mt-2 text-gray-400">Select the service and package you want.</p>
+                        </div>
+                         <div class="text-center">
+                            <div class="relative inline-block">
+                                <div class="w-20 h-20 flex items-center justify-center rounded-full glass-effect border-2 border-indigo-500 text-indigo-400 text-3xl font-bold mx-auto">2</div>
+                            </div>
+                            <h3 class="mt-4 text-xl font-semibold">Provide Details</h3>
+                            <p class="mt-2 text-gray-400">Enter your username or target link, no password required.</p>
+                        </div>
+                         <div class="text-center">
+                            <div class="relative inline-block">
+                                <div class="w-20 h-20 flex items-center justify-center rounded-full glass-effect border-2 border-pink-500 text-pink-400 text-3xl font-bold mx-auto">3</div>
+                            </div>
+                            <h3 class="mt-4 text-xl font-semibold">Make Payment</h3>
+                            <p class="mt-2 text-gray-400">Complete the payment through the available methods.</p>
+                        </div>
+                         <div class="text-center">
+                            <div class="relative inline-block">
+                                <div class="w-20 h-20 flex items-center justify-center rounded-full glass-effect border-2 border-green-500 text-green-400 text-3xl font-bold mx-auto">4</div>
+                            </div>
+                            <h3 class="mt-4 text-xl font-semibold">Order Processed</h3>
+                            <p class="mt-2 text-gray-400">Wait and see the results on your account!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-black bg-opacity-20">
+            <div class="container mx-auto px-6 max-w-3xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Frequently Asked Questions</h2>
+                    <p class="text-gray-400 mt-2">Find answers to your questions here.</p>
+                </div>
+                <div class="space-y-4">
+                    <details class="glass-effect rounded-lg p-6 faq-item">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                            Is this service safe for my account?
+                            <i data-feather="chevron-down" class="transition-transform duration-300"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-300">
+                            Absolutely safe. We never ask for your password or login access. The process is done externally, so it won't harm your account's security.
+                        </p>
+                    </details>
+                    <details class="glass-effect rounded-lg p-6 faq-item">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                            How long does the process take?
+                           <i data-feather="chevron-down" class="transition-transform duration-300"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-300">
+                            The process usually starts within minutes of successful payment. Delivery speed varies by service and order size, but we strive for the fastest delivery possible.
+                        </p>
+                    </details>
+                    <details class="glass-effect rounded-lg p-6 faq-item">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                            Can the followers decrease (drop)?
+                            <i data-feather="chevron-down" class="transition-transform duration-300"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-300">
+                            Some drop can occur over time. However, we provide services labeled "Guaranteed" or "Refill," which we will replenish for free if a drop occurs within the warranty period.
+                        </p>
+                    </details>
+                     <details class="glass-effect rounded-lg p-6 faq-item">
+                        <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                           What payment methods are available?
+                            <i data-feather="chevron-down" class="transition-transform duration-300"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-300">
+                            We support various popular international payment methods, including Credit/Debit Cards, PayPal, and Cryptocurrency for your convenience.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-10">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <p>&copy; 2025 Follower provider. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="hover:text-white"><i data-feather="twitter"></i></a>
+                <a href="#" class="hover:text-white"><i data-feather="instagram"></i></a>
+                <a href="#" class="hover:text-white"><i data-feather="facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
+
